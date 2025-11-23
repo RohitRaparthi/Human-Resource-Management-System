@@ -44,15 +44,37 @@ A full-stack Human Resource Management System built for organisation administrat
 
 ## 🧩 Database Schema
 
-organisations(id, name)
-users(id, organisation_id, name, email, password_hash)
-employees(id, organisation_id, first_name, last_name, email)
-teams(id, organisation_id, name, description)
-employee_teams(id, employee_id, team_id)
+### organisations
+- id (PK)
+- name
 
+### users
+- id (PK)
+- organisation_id (FK → organisations.id)
+- name
+- email (unique)
+- password_hash
 
-✔ Employees & Teams linked using join table  
-✔ Strict organisation-based data isolation
+### employees
+- id (PK)
+- organisation_id (FK → organisations.id)
+- first_name
+- last_name
+- email
+
+### teams
+- id (PK)
+- organisation_id (FK → organisations.id)
+- name
+- description
+
+### employee_teams (Join Table — Many-to-Many)
+- id (PK)
+- employee_id (FK → employees.id)
+- team_id (FK → teams.id)
+
+✔ Employees can belong to multiple teams  
+✔ Data is fully isolated per organisation  
 
 ---
 
