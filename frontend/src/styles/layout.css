@@ -1,0 +1,67 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  background-color: #1a73e8;
+  color: #ffffff;
+  padding: 10px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+}
+
+.app-title {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-link {
+  color: #e5efff;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  background-color: rgba(15, 23, 42, 0.18);
+}
+
+.nav-btn {
+  font-size: 13px;
+  padding: 7px 12px;
+}
+
+.logout-btn {
+  background-color: rgba(15, 23, 42, 0.25);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: rgba(15, 23, 42, 0.35);
+}
+
+.main-shell {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.content-card {
+  width: 100%;
+  max-width: 1040px;
+}

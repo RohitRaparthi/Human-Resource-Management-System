@@ -1,0 +1,94 @@
+.teams-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.team-create {
+  margin-bottom: 16px;
+}
+
+.team-list {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.team-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  margin-bottom: 8px;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.team-row:hover {
+  background-color: #eef2ff;
+  box-shadow: 0 4px 12px rgba(129, 140, 248, 0.25);
+}
+
+.team-row-active {
+  border: 1px solid #1a73e8;
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+}
+
+.team-name-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.team-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.team-description {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.team-delete-btn {
+  font-size: 12px;
+}
+
+.assign-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.team-members-list {
+  list-style: none;
+}
+
+.team-member-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  margin-bottom: 8px;
+}
+
+.team-member-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.team-member-email {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.team-member-remove-btn {
+  font-size: 12px;
+}
